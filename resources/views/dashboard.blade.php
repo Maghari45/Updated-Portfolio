@@ -1,4 +1,3 @@
-<x-layouts::app :title="__('Dashboard')">
     <!-- <div class="flex h-full w-full flex-1 flex-col gap-4 rounded-xl">
         <div class="grid auto-rows-min gap-4 md:grid-cols-3">
             <div class="relative aspect-video overflow-hidden rounded-xl border border-neutral-200 dark:border-neutral-700">
@@ -511,14 +510,14 @@
             <p class="text-zinc-400 text-sm sm:text-lg font-light max-w-2xl">I build several site industries with any kind.</p>
         </div>
         <div class="grid grid-cols-2 md:grid-cols-4 gap-4 sm:gap-6 fade-up" id="industry-grid">
-            <div class="industry-node group"><img src="https://picsum.photos/seed/automotive/400/300" class="industry-img" alt="Auto"><div class="industry-overlay"></div><span class="industry-text">Automotive</span></div>
-            <div class="industry-node group"><img src="https://picsum.photos/seed/beauty/400/300" class="industry-img" alt="Beauty"><div class="industry-overlay"></div><span class="industry-text">Beauty & Care</span></div>
-            <div class="industry-node group"><img src="https://picsum.photos/seed/landscape/400/300" class="industry-img" alt="Landscape"><div class="industry-overlay"></div><span class="industry-text">Landscaping</span></div>
-            <div class="industry-node group"><img src="https://picsum.photos/seed/contractor/400/300" class="industry-img" alt="Contractor"><div class="industry-overlay"></div><span class="industry-text">Contractor</span></div>
-            <div class="industry-node group"><img src="https://picsum.photos/seed/construction/400/300" class="industry-img" alt="Construction"><div class="industry-overlay"></div><span class="industry-text">Construction</span></div>
-            <div class="industry-node group"><img src="https://picsum.photos/seed/fitness/400/300" class="industry-img" alt="Fitness"><div class="industry-overlay"></div><span class="industry-text">Fitness</span></div>
-            <div class="industry-node group"><img src="https://picsum.photos/seed/medical/400/300" class="industry-img" alt="Medical"><div class="industry-overlay"></div><span class="industry-text">Medical</span></div>
-            <div class="industry-node group"><img src="https://picsum.photos/seed/consultant/400/300" class="industry-img" alt="Consultant"><div class="industry-overlay"></div><span class="industry-text">Consultant</span></div>
+            <div class="industry-node group"><img src="{{ asset('images/Automotive.png') }}" class="industry-img" alt="Auto"><div class="industry-overlay"></div><span class="industry-text">Automotive</span></div>
+            <div class="industry-node group"><img src="{{ asset('images/Beauty and Care.png') }}" class="industry-img" alt="Beauty"><div class="industry-overlay"></div><span class="industry-text">Beauty & Care</span></div>
+            <div class="industry-node group"><img src="{{ asset('images/Landscaping.png') }}" class="industry-img" alt="Landscape"><div class="industry-overlay"></div><span class="industry-text">Landscaping</span></div>
+            <div class="industry-node group"><img src="{{ asset('images/Contractor.png') }}" class="industry-img" alt="Contractor"><div class="industry-overlay"></div><span class="industry-text">Contractor</span></div>
+            <div class="industry-node group"><img src="{{ asset('images/Construction.png') }}" class="industry-img" alt="Construction"><div class="industry-overlay"></div><span class="industry-text">Construction</span></div>
+            <div class="industry-node group"><img src="{{ asset('images/Fitness.png') }}" class="industry-img" alt="Fitness"><div class="industry-overlay"></div><span class="industry-text">Fitness</span></div>
+            <div class="industry-node group"><img src="{{ asset('images/Medical.png') }}" class="industry-img" alt="Medical"><div class="industry-overlay"></div><span class="industry-text">Medical</span></div>
+            <div class="industry-node group"><img src="{{ asset('images/Consultant.png') }}" class="industry-img" alt="Consultant"><div class="industry-overlay"></div><span class="industry-text">Consultant</span></div>
         </div>
     </section>
 
@@ -604,6 +603,7 @@
                     <span class="px-3 sm:px-4 py-1.5 sm:py-2 bg-zinc-900 border border-zinc-800 rounded-lg text-[10px] sm:text-[11px] font-bold uppercase tracking-wider text-zinc-400 group-hover:border-pink-500 transition-all">HTML / CSS</span>
                     <span class="px-3 sm:px-4 py-1.5 sm:py-2 bg-zinc-900 border border-zinc-800 rounded-lg text-[10px] sm:text-[11px] font-bold uppercase tracking-wider text-zinc-400 group-hover:border-pink-500 transition-all">PHP Logic</span>
                     <span class="px-3 sm:px-4 py-1.5 sm:py-2 bg-zinc-900 border border-zinc-800 rounded-lg text-[10px] sm:text-[11px] font-bold uppercase tracking-wider text-zinc-400 group-hover:border-pink-500 transition-all">UI Designing</span>
+                    <span class="px-3 sm:px-4 py-1.5 sm:py-2 bg-zinc-900 border border-zinc-800 rounded-lg text-[10px] sm:text-[11px] font-bold uppercase tracking-wider text-zinc-400 group-hover:border-pink-500 transition-all">LARAVEL FRAMEWORK</span>
                 </div>
             </div>
             <div class="tool-card group">
@@ -612,7 +612,9 @@
                 <div class="flex flex-wrap gap-2 sm:gap-3">
                     <span class="px-3 sm:px-4 py-1.5 sm:py-2 bg-zinc-900 border border-zinc-800 rounded-lg text-[10px] sm:text-[11px] font-bold uppercase tracking-wider text-zinc-400 group-hover:border-pink-500 transition-all">WordPress</span>
                     <span class="px-3 sm:px-4 py-1.5 sm:py-2 bg-zinc-900 border border-zinc-800 rounded-lg text-[10px] sm:text-[11px] font-bold uppercase tracking-wider text-zinc-400 group-hover:border-pink-500 transition-all">DUDA Builder</span>
-                    <span class="px-3 sm:px-4 py-1.5 sm:py-2 bg-pink-500/10 border border-pink-500/30 rounded-lg text-[10px] sm:text-[11px] font-bold uppercase tracking-wider text-pink-500">SEO Strategy</span>
+                    <span class="px-3 sm:px-4 py-1.5 sm:py-2 bg-zinc-900 border border-zinc-800 rounded-lg text-[10px] sm:text-[11px] font-bold uppercase tracking-wider text-zinc-400 group-hover:border-pink-500 transition-all">GODADDY</span>
+                    <span class="px-3 sm:px-4 py-1.5 sm:py-2 bg-zinc-900 border border-zinc-800 rounded-lg text-[10px] sm:text-[11px] font-bold uppercase tracking-wider text-zinc-400 group-hover:border-pink-500 transition-all">VS CODE</span>
+                    <span class="px-3 sm:px-4 py-1.5 sm:py-2 bg-pink-500/10 border border-pink-500/30 rounded-lg text-[10px] sm:text-[11px] font-bold uppercase tracking-wider text-pink-500">SEO STRATEGY</span>
                 </div>
             </div>
             <div class="tool-card group">
@@ -946,4 +948,4 @@ document.addEventListener("DOMContentLoaded", () => {
 </script>
 </body>
 </html>
-</x-layouts::app>
+
